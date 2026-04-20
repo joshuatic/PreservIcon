@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest an improvement or new capability for PreservIcon
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea.
+        Good requests explain the problem first, then the proposed solution.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What pain point or workflow gap are you trying to address?
+      placeholder: I want PreservIcon to restore a layout with a hotkey when switching between gaming and work setups.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the feature you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Did you try another workflow, tool, or workaround?
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Extra context
+      description: Add mockups, examples, or related references if helpful.
+

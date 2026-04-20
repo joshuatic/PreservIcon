@@ -1,0 +1,74 @@
+name: Bug report
+description: Report a reproducible problem with PreservIcon
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+        Please include enough detail for someone else to reproduce the issue.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What went wrong?
+      placeholder: Desktop icons restore to the wrong monitor after reconnecting a display.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps that trigger the issue.
+      placeholder: |
+        1. Save a layout on a dual-monitor setup
+        2. Disconnect one monitor
+        3. Restore the layout
+        4. Observe the result
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: Icons should restore onto the remaining monitor in roughly the same arrangement.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: Icons restore partially and several land on the wrong side of the desktop.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: PreservIcon version
+      placeholder: v1.0.0
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Desktop setup
+      description: Include monitor count, resolution, scaling, and whether Auto Arrange / Align to Grid are enabled.
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Extra context
+      description: Add screenshots, error messages, logs, or anything else that might help.
+

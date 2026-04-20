@@ -1,0 +1,16 @@
+build/
+target/
+
+*.ilk
+*.obj
+*.pdb
+*.res
+*.log
+
+# Because Webstorm wants to crash, we ignore its crash logs.
+hs_err_pid*.log
+replay_pid*.log
+
+.qtcreator/
+.idea/
+.idea/
